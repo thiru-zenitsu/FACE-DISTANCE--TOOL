@@ -1,0 +1,41 @@
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python cache/compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code settings
+.vscode/
+
+# Environment variables / secrets
+.env
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build/distribution files
+build/
+dist/
+*.egg-info/
+
+# Jupyter notebook checkpoints (if any)
+.ipynb_checkpoints/
+
+# Model/data files (if large — optional, only if you don't want to track them)
+*.h5
+*.pt
+*.onnx
+*.dat
+
+# Camera captures / output images (if your app saves test frames)
+captures/
+output/
